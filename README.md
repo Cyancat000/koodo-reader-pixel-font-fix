@@ -20,14 +20,21 @@
 
 ## 阅读效果对比
 
-*演示文本:凑佳苗《告白 演示字体: [ZLabs-RoundPix-12px](https://github.com/Astro-2539/ZLabs-RoundPix-12px)。字体需另行安装。*
+*演示文本:凑佳苗《告白》 演示字体: [ZLabs-RoundPix-12px](https://github.com/Astro-2539/ZLabs-RoundPix-12px)。字体需另行安装。*
 
 建议点击图片查看原图，按 **100%** 比例对比第二、三张的笔画边缘。缩放图片也会让像素字看起来发虚。
 
-| ① 未安装脚本 | ② 解除字号限制 | ③ 开启像素字体修复 |
-| :---: | :---: | :---: |
-| [![未安装脚本时的阅读效果](screenshots/01.png)](screenshots/01.png) | [![解除字号限制并使用 12 px 字号](screenshots/02.png)](screenshots/02.png) | [![保持 12 px 并开启像素字体修复](screenshots/03.png)](screenshots/03.png) |
-| 最小字号为 13 px | 调至 12 px，个别字仍发虚 | 保持 12 px，字距均匀，笔画更清晰 |
+| ① 未安装脚本 |
+| :---: |
+| ① 未安装脚本 |
+| [![未安装脚本时的阅读效果](screenshots/01.png)](screenshots/01.png) |
+| 最小字号为 13 px |
+| ② 解除字号限制 |
+|  [![解除字号限制并使用 12 px 字号](screenshots/02.png)](screenshots/02.png) |
+| 调至 12 px，个别字仍发虚 |
+| ③ 开启像素字体修复 |
+| [![保持 12 px 并开启像素字体修复](screenshots/03.png)](screenshots/03.png) |
+| 保持 12 px，字距均匀，笔画更清晰 |
 
 ## 许可
 
