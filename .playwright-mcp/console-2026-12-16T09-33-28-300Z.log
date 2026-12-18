@@ -1,0 +1,3 @@
+[   57778ms] TypeError: Cannot read properties of undefined (reading 'startsWith')
+    at isPaginatedBook (https://web.koodoreader.com/static/index-BS9fTYGt.js:18:108623)
+    at https://web.koodoreader.com/static/index-BS9fTYGt.js:200:102560

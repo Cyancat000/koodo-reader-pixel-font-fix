@@ -1,0 +1,97 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6] [cursor=pointer]: 
+    - generic [ref=e8] [cursor=pointer]: 
+    - generic [ref=e10] [cursor=pointer]: 
+    - text: 
+    - generic "Reading" [ref=e12] [cursor=pointer]: 
+    - generic "Toggle menu" [ref=e14] [cursor=pointer]: 
+  - generic [ref=e16] [cursor=pointer]: 
+  - generic [ref=e18] [cursor=pointer]: 
+  - generic [ref=e21]:
+    - generic [ref=e22] [cursor=pointer]: 
+    - generic [ref=e23]: Reading option
+    - generic [ref=e24]:
+      - generic [ref=e25] [cursor=pointer]: Theme
+      - generic [ref=e26] [cursor=pointer]: Layout
+      - generic [ref=e27] [cursor=pointer]: Font
+      - generic [ref=e28] [cursor=pointer]: More
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - text: Background color
+          - generic [ref=e32] [cursor=pointer]:
+            - text: Clear
+            - generic [ref=e33]: 
+        - list [ref=e34]:
+          - listitem [ref=e35] [cursor=pointer]:
+            - generic [ref=e36]: 
+          - listitem [ref=e37] [cursor=pointer]
+          - listitem [ref=e38] [cursor=pointer]
+          - listitem [ref=e39] [cursor=pointer]
+          - listitem [ref=e40] [cursor=pointer]
+        - generic [ref=e41]:
+          - text: Text color
+          - generic [ref=e42] [cursor=pointer]:
+            - text: Clear
+            - generic [ref=e43]: 
+        - list [ref=e44]:
+          - listitem [ref=e45] [cursor=pointer]:
+            - generic [ref=e46]: 
+          - listitem [ref=e47] [cursor=pointer]
+          - listitem [ref=e48] [cursor=pointer]
+          - listitem [ref=e49] [cursor=pointer]
+          - listitem [ref=e50] [cursor=pointer]
+        - generic [ref=e51]: Theme
+        - generic [ref=e52]:
+          - generic [ref=e53] [cursor=pointer]: 羊皮
+          - generic [ref=e55] [cursor=pointer]: 护眼
+          - generic [ref=e57] [cursor=pointer]: 白天
+          - generic [ref=e59] [cursor=pointer]: 黑夜
+          - generic [ref=e61] [cursor=pointer]: 古卷
+          - generic [ref=e63] [cursor=pointer]: 晨雾
+          - generic [ref=e65] [cursor=pointer]: 紫萝
+          - generic [ref=e67] [cursor=pointer]: 樱花
+          - generic [ref=e69] [cursor=pointer]: 木纹
+          - generic [ref=e71] [cursor=pointer]: 素雅
+          - generic [ref=e73] [cursor=pointer]: 深林
+          - generic [ref=e75] [cursor=pointer]: 深海
+          - generic [ref=e77] [cursor=pointer]: 珊瑚
+          - generic [ref=e79] [cursor=pointer]: 薄荷
+          - generic [ref=e81] [cursor=pointer]: 薰衣
+          - generic [ref=e83] [cursor=pointer]: 奶油
+          - generic [ref=e85] [cursor=pointer]: 深棕
+          - generic [ref=e87] [cursor=pointer]: 橄榄
+          - generic [ref=e89] [cursor=pointer]: 玫瑰
+          - generic [ref=e91] [cursor=pointer]: 石板
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - text: Brightness
+          - spinbutton [ref=e95]: "1"
+          - text: "1"
+        - generic [ref=e96]:
+          - generic [ref=e97]: "0.3"
+          - slider [ref=e99]: "1"
+          - generic [ref=e100]: "1"
+      - generic [ref=e101] [cursor=pointer]: Keep the original background in PDFs
+      - generic [ref=e105] [cursor=pointer]: Invert color
+      - generic [ref=e109] [cursor=pointer]: Hide mimical background
+      - generic [ref=e113] [cursor=pointer]: 
+  - generic [ref=e116]:
+    - generic [ref=e117]:
+      - generic [ref=e118] [cursor=pointer]: 
+      - generic [ref=e119]: Unknown author
+      - paragraph [ref=e125]
+      - paragraph [ref=e126]: "Author: Unknown author"
+      - generic [ref=e127]: "Reading time: 0 min"
+      - generic [ref=e129]:
+        - textbox "Search in the Book" [ref=e130]
+        - generic [ref=e131] [cursor=pointer]: 
+      - generic [ref=e133]:
+        - generic [ref=e134] [cursor=pointer]: Content
+        - generic [ref=e135] [cursor=pointer]: Bookmark
+        - generic [ref=e136] [cursor=pointer]: Note
+        - generic [ref=e137] [cursor=pointer]: Highlight
+    - generic [ref=e139]:
+      - generic:
+        - list
